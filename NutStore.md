@@ -1,0 +1,1 @@
+https://github.com/leyuuu/fastlinux/wiki/_new
